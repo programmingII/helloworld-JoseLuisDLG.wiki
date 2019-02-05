@@ -1,0 +1,11 @@
+**Máquina Virtual:** es un software que simula un sistema de computación y puede ejecutar programas como si fuese una computadora real. Este software en un principio fue definido como "un duplicado eficiente y aislado de una máquina física". La acepción del término actualmente incluye a máquinas virtuales que no tienen ninguna equivalencia directa con ningún hardware real. Uno de los usos domésticos más extendidos de las máquinas virtuales es ejecutar sistemas operativos para "probarlos".
+
+**JAR:** Un archivo JAR (por sus siglas en inglés, Java ARchive) es un tipo de archivo que permite ejecutar aplicaciones y herramientas escritas en el lenguaje Java.
+
+**Buffered Streams:** La mayoría de los ejemplos que hemos visto hasta ahora utilizan E / S sin búfer. Esto significa que cada solicitud de lectura o escritura es manejada directamente por el sistema operativo subyacente. Esto puede hacer que un programa sea mucho menos eficiente, ya que cada solicitud de este tipo a menudo activa el acceso al disco, la actividad de la red o alguna otra operación que es relativamente cara. Para reducir este tipo de sobrecarga, la plataforma Java implementa flujos de E / S en búfer. Los flujos de entrada con búfer leen datos de un área de memoria conocida como búfer; la API de entrada nativa se llama solo cuando el búfer está vacío. De manera similar, las secuencias de salida en búfer escriben datos en un búfer, y la API de salida nativa se llama solo cuando el búfer está lleno.
+
+**Package:** Un paquete o package de Java es un conjunto de clases e interfaces relacionadas entre sí. Por un lado, las clases e interfaces que forman parte de la plataforma Java se estructuran en varios paquetes organizados por funciones o tareas.
+
+**Metodo Main:** El método main en java es un estándar utilizado por la JVM para iniciar la ejecución de cualquier programa Java. Dicho método se conoce como punto de entrada de la aplicación java, pero no en el caso de contenedores gestionados por ambientes como Servlets, EJB o MIDlet ellos tienen métodos de ciclo de vida propios.
+
+**Lamda:** Con la adición de expresiones lambda podemos crear código más conciso y significativo, además de abrir la puerta hacia la programación funcional en Java, en donde las funciones juegan un papel fundamental. 
